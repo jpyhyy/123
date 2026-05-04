@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <title>购物车 · 简洁删除</title>
+    <style>
+        /* 极简重置 + 干净风格 */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #f5f7fb;
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+            padding: 2rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        /* 卡片容器 */
+        #div_container {
+            max-width: 1000px;
+            width: 100%;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+            padding: 1.5rem;
+        }
+
+        /* 表格：干净边框 */
+        #tbl_product {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.9rem;
+        }
+
+        #tbl_product th,
+        #tbl_product td {
+            border: 1px solid #e2e8f0;
+            padding: 12px 8px;
+            text-align: center;
+        }
+
+        #tbl_product th {
+            background: #f8fafc;
+            font-weight: 600;
+            color: #1e293b;
+        }
+
+        #tbl_product td {
+            color: #334155;
+        }
+
+        /* 删除图标 */
+        .delImg {
+            width: 24px;
+            height: 24px;
+            cursor: pointer;
+            vertical-align: middle;
+            transition: opacity 0.2s;
+        }
+        .delImg:hover {
+            opacity: 0.7;
+        }
+
+        /* 总计行背景微淡 */
+        #tbl_product tfoot tr {
+            background: #fef9e3;
+            font-weight: 500;
+        }
+
+        /* 按钮组 */
+        .pagination-bar {
+            text-align: center;
+            margin-top: 24px;
+        }
+        .btn {
+            border: 1px solid #cbd5e1;
+            background: white;
+            padding: 6px 16px;
+            margin: 0 4px;
+            border-radius: 30px;
+            font-size: 0.8rem;
+            cursor: pointer;
+            transition: 0.1s;
+        }
+     
+
+    </style>
+				<link rel="stylesheet" href="font/iconfont.css">
+</head>
+<body>
+	<div class="box">鼠标移动会变色</div>
+<div id="div_container">
+    <div id="div_fruit_list">
+        <table id="tbl_product">
+            <thead>
+                <tr>
+                    <th>名称</th>
+                    <th>单价</th>
+                    <th>数量</th>
+                    <th>小计</th>
+                    <th>操作</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>广灵剪纸</td>
+                    <td>5</td>
+                    <td>20</td>
+                    <td>100</td>
+                    <td><span id="pid1" class="iconfont icon-Gc_14_face-ClearCircle"></span></td>
+                </tr>
+                <tr>
+                    <td>九龙壁笔袋</td>
+                    <td>20</td>
+                    <td>60</td>
+                    <td>100</td>
+                    <td><span id="pid2" class="iconfont icon-Gc_14_face-ClearCircle"></span></td>
+                </tr>
+                <tr>
+                    <td>文创戒指</td>
+                    <td>4</td>
+                    <td>25</td>
+                    <td>100</td>
+                    <td><span id="pid3" class="iconfont icon-Gc_14_face-ClearCircle"></span></td>
+                </tr>
+                <tr>
+                    <td>云冈笔记本</td>
+                    <td>3</td>
+                    <td>30</td>
+                    <td>90</td>
+                    <td><span id="pid4" class="iconfont icon-Gc_14_face-ClearCircle"></span></td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td colspan="3">总计</td>
+                    <td id="totalDisplay">390</td>
+                    <td></td>
+                </tr>
+            </tfoot>
+        </table>
+
+        <div class="pagination-bar">
+            <input type="button" value="首  页" class="btn">
+            <input type="button" value="上一页" class="btn">
+            <input type="button" value="下一页" class="btn" disabled>
+            <input type="button" value="尾  页" class="btn" disabled>
+        </div>
+    </div>
+</div>
+
+<script>
+	let box=document.querySelectorAll('.box')
+	box.onmouseenter=function(){
+		this.style.backgroundColor='lightblue'
+	}
+let icons=document.querySelectorAll('#tbl_product span')
+for(let i=0;i<icons.length;i++)
+(
+icons[i].addEventListener('click',function(){
+	let pid=this.id;
+	alert('ddddddddddddddddd')
+	confirm('你确定要删除pid为'+pid+'的产品吗')
+	if(flag){}
+})
+)
+</script>
+</body>
+</html>

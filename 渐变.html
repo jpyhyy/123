@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title></title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;   
+        }
+        .card {
+            width: 400px;
+            height: 300px;
+            position: relative;
+            overflow: hidden;
+            cursor: pointer;
+            border-radius: 8px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+        }
+        .product {
+            width: 100%;
+            height: 100%;
+            transition: transform 0.6s ;
+        }
+        .card:hover .product {
+            transform: scale(1.1);
+        } 
+        .mask {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to bottom, 
+                transparent 0%, 
+                rgba(255, 255, 255, 0.6) 50%,
+                rgba(77, 77, 77, 0.9) 100%
+            );
+            opacity: 0;
+            transition: opacity 0.4s ;
+        }
+
+        .card:hover .mask {
+            opacity: 1;
+        }
+
+        /* 内容区域 - 默认位置 */
+        .intro {
+            position: absolute;
+            bottom: 100px;
+            left: 30px;
+            right: 30px;
+            color: white;
+            transition: transform 0.4s ;
+        }
+		.card:hover .intro {
+		    transform: translateY(-20px);
+		}
+
+        .subtitle {
+			position: absolute;
+            font-size: 14px;
+            color: rgba(255,255,255,0.8);
+            margin-bottom: -20px;
+			left: 30px;
+            opacity: 0;
+            transform: translateY(10px);
+            transition: all 0.4s;
+        }
+		.card:hover .subtitle {
+		    opacity: 1;
+		    transform: translateY(-20px);
+		}
+        .title {
+            font-size: 24px;
+            font-weight: bold;
+            
+            transform: translateY(0);
+            transition: transform 0.4s ;
+        }
+        .btn {
+            display: inline-block;
+            padding: 8px 20px;
+            border: 1px solid rgba(255,255,255,0.6);
+            border-radius: 20px;
+            font-size: 13px;
+            color: white;
+            text-decoration: none;
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.4s ease 0.2s;
+        }
+
+        .btn:hover {
+            background: rgba(255,255,255,0.2);
+            border-color: white;
+        }
+
+        .card:hover .btn {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="product"><img src="images/ca727ce4f84dc1db9f55118303d80f07.webp" alt="" /></div>
+        <div class="mask"></div>
+        <div class="intro">
+            行业洞察
+            <div class="title">迈向智能世界2030</div>
+        </div>
+		<div class="subtitle">了解详细</div>
+    </div>
+</body>
+</html>

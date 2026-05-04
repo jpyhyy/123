@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        #clock {
+            font-size: 48px;
+            font-family: monospace;
+            text-align: center;
+            margin-top: 50px;
+        }
+        button {
+            display: block;
+            margin: 20px auto;
+            padding: 10px 20px;
+        }
+    </style>
+</head>
+<body>
+    <div id="clock">0</div>
+    <button id="stopBtn">停止计时</button>
+    
+    <script>
+    let clock=document.querySelector('#clock');
+    let stop=document.querySelector('#stopBtn');
+    let count=0;
+    function jishi(){
+      count++;
+    
+      clock.innerText=count;
+    }
+    setInterval(jishi,1000);
+	
+    </script>
+</body>
+</html>

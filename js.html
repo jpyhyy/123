@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title></title>
+		<style>
+			.test{
+				color: red;
+				font-size: 48px;
+			}
+			.new{
+				text-decoration: underline;
+				font-style: italic;
+			}
+		</style>
+	</head>
+	<body>
+		<div class="test"">hello</div>
+		<div class="test">think you</div>
+		<div class="test">are you ok</div>
+		<script>
+			let div=document.querySelectorAll('.test')
+			for(let i=0;i<div.length;i++){
+				div[i].style.color='red'
+				div[i].classList.add('new')
+				// 新增加style中新的css，原来没有定义
+				div[i].classList.remove('test')
+				// 移除新加的效果
+			}
+			// console.log(div)
+			div.innerHTML='<strong>dom模型</strong>'
+			div.style.color='red'
+			div.style.fontsize='48px'
+		</script>
+	</body>
+</html>

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>课程网站导航</title>
+    <style>
+        /* 全局重置，消除默认边距 */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            list-style: none;
+            text-decoration: none;
+        }
+
+        /* 导航栏容器 */
+        .nav {
+            width: 80%;
+            height: 60px; /* 导航栏高度，可调整 */
+            background: #b32424; /* 截图的深红色 */
+            box-shadow: 0 2px 8px rgba(0,0,0,0.15); /* 你要的阴影 */
+			margin: 0% auto;
+        }
+
+        /* 一级导航列表（弹性布局，横向排列） */
+        .nav > ul {
+            display: flex;
+            justify-content: center; /* 居中对齐 */
+            align-items: center;
+            height: 100%;
+        }
+
+        /* 一级导航项 */
+        .nav > ul > li {
+            position: relative; /* 给二级菜单做定位基准 */
+            padding: 0 30px; /* 菜单项左右间距 */
+            height: 100%;
+            line-height: 60px; /* 垂直居中文字 */
+			text-decoration: underline #fff;
+			
+			
+        }
+
+        /* 一级导航链接样式 */
+        .nav > ul > li > a {
+            color: #fff;
+            font-size: 18px;
+            font-weight: bold;
+            transition: all 0.3s;
+			
+        }
+
+        /* 二级菜单（默认隐藏） */
+        .sub-nav {
+            position: absolute;
+            top: 100%; /* 紧贴父级底部 */
+            left: 0;
+            width: 120px; /* 二级菜单宽度，可调整 */
+            background: #b32424; /* 和一级导航同色 */
+            display: none; /* 默认隐藏 */
+            box-shadow: 0 4px 8px rgba(0,0,0,0.15); /* 二级菜单阴影 */
+        }
+
+        /* 二级菜单项 */
+        .sub-nav li {
+            height: 50px;
+            line-height: 50px;
+            text-align: center;
+        }
+
+        /* 二级菜单链接样式 */
+        .sub-nav li a {
+            color: #fff;
+            font-size: 16px;
+            display: block;
+            width: 100%;
+            height: 100%;
+        }
+
+        /* 鼠标悬浮二级菜单项时高亮（对应截图的橙色） */
+        .sub-nav li a:hover {
+            background: #f2994a; /* 截图的橙色高亮 */
+            color: #fff;
+        }
+
+        /* 鼠标悬浮一级菜单项时，显示二级菜单 */
+        .nav > ul > li:hover .sub-nav {
+            display: block;
+        }
+
+        /* 一级菜单hover效果（可选，增强交互） */
+        .nav > ul > li:hover > a {
+            color: #f2994a;
+        }
+    </style>
+</head>
+<body>
+    <!-- 导航栏结构 -->
+    <nav class="nav">
+        <ul>
+            <li><a href="">首页</a></li>
+            <li><a href="">课程概况</a>
+			<ul class="sub-nav">
+				<li><a href="">课程简介</a></li>
+				<li><a href="">课程目标</a></li>
+				<li><a href="">教学视频</a></li>
+				<li><a href="">课程要求</a></li>
+			</ul>
+			</li>
+            <li><a href="">教学大纲</a></li>
+            <li><a href="">教学日历</a></li>
+            <li><a href="">电子教室</a></li>
+            <li><a href="">演示课件</a></li>
+            <li><a href="">教学录像</a></li>
+            <li><a href="">教师团队</a></li>
+            <li>
+               <a href="">教学指导</a>
+                <!-- 二级下拉菜单 -->
+                <ul class="sub-nav">
+                    <li><a href="">重点难点</a></li>
+                    <li><a href="">教材教参</a></li>
+                    <li><a href="">课后作业解答</a></li>
+                    <li><a href="">实验指导</a></li>
+                </ul>
+            </li>
+            <li><a href="">交流答疑</a></li>
+        </ul>
+    </nav>
+</body>
+</html>

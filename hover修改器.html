@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title></title>
+		<style>
+			a{
+				text-decoration: none;
+				color: red;
+				
+			}
+			a:hover{
+				text-decoration: underline;
+				font-weight: bold;
+				color: green;
+			}
+		/* 伪类选择器：移上是超链接去发生改变 */
+		div{
+			background-color: aqua;
+			width: 50px;
+			height: 200px;
+		}
+		div:hover{
+			background-color: aquamarine;
+		}
+		.banner{
+			width: 400px;
+		}
+		.banner:hover{
+			width: 500px;
+			border: 3px solid red;
+		}
+		#username{
+			width: 400px;
+			height: 40px;
+			border: 2px solid red;
+			outline: 0;
+		}
+		#username:focus{
+			border: 2px solid green;
+		}
+		</style>
+	</head>
+	<body>
+		<input type="text" /id="username">
+		<a href="#">这是一个超链接</a>
+		<div></div>
+		<img src="images/libai.jpg" alt="" class="banner">
+		<input type="text" />
+	</body>
+</html>

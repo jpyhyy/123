@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title></title>
+		<style>
+			p{
+				color: red;
+			}
+			div p{
+				color: green;
+			}
+			/* 某个范围内设置标签样式 */
+			div>span{
+				color: aquamarine;
+			}
+			/* 控制后一代可以叠加 */
+		</style>
+	</head>
+	<body>
+		<div>
+			<span>div中的span</span>
+			<p>div中的段落
+			<span>div中的p中的span</span></p>
+			
+		</div>
+		<span>div中外的段落</span>
+		<p>wai</p>
+	</body>
+</html>

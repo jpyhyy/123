@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title></title>
+		<style>
+		/* 全局重置，消除默认边距，统一盒模型 */
+		* {
+		  margin: 0;
+		  padding: 0;
+		  box-sizing: border-box;
+		  list-style: none;
+		  text-decoration: none;
+		}
+		
+		/* 主容器main：水平居中，相对定位作为子元素基准 */
+		.main{
+		  background-color: red;
+		  width: 800px;
+		  height: 400px;
+		  display: block;
+		  position: relative;
+		  margin: 0 auto; /* 水平居中核心 */
+		  overflow: hidden; /* 防止内容溢出 */
+		}
+		
+		/* 左侧导航栏leftnav：固定在main左侧，绝对定位 */
+		.leftnav{
+		  background-color: #aaff7f;
+		  width: 200px;
+		  position: absolute;
+		  left: 0;
+		  top: 0;
+		  height: 100%; /* 占满main高度 */
+		  z-index: 10; /* 层级高于banner，确保可点击 */
+		}
+		
+		
+		
+		
+		/* 导航栏span：样式优化，hover效果 */
+		.leftnav li span{
+						height: 40px;
+						text-align: center;
+						background-color: aqua;
+						display: flex;
+					}
+		
+		.leftnav li span:hover{
+		  background-color: aquamarine;
+		}
+		
+		/* 导航栏对应内容.store：默认隐藏，hover显示 */
+		.leftnav li .store{
+		  width: 600px; /* 800-200=600，铺满main右侧 */
+		  height: 400px; /* 占满main高度 */
+		  position: absolute;
+		  left: 200px; /* 紧贴导航栏右侧 */
+		  top: 0;
+		  background: #fff; /* 背景色，覆盖banner */
+		  display: none; /* 默认隐藏 */
+		  z-index: 20; /* 层级高于banner，hover时显示在最上层 */
+		  line-height: 400px; /* 内容垂直居中 */
+		  text-align: center;
+		  font-size: 24px;
+		}
+		
+		/* hover li时，显示对应.store */
+		.leftnav li:hover .store{
+		  display: block;
+		}
+		
+		/* 轮播图banner：放在main右侧，和导航栏并列 */
+		#banner{
+		  width: 600px;
+		  height: 400px;
+		  position: absolute;
+		  left: 200px; /* 紧贴导航栏右侧 */
+		  top: 0;
+		  z-index: 5; /* 层级低于leftnav和store，作为背景 */
+		}
+		
+		/* 轮播图图片：铺满banner容器 */
+		#banner img {
+		  width: 100%;
+		  height: 100%;
+		  object-fit: cover; /* 保持比例，不变形 */
+		}
+		
+		/* 轮播左右按钮 */
+		.prev, .next{
+		  position: absolute;
+		  top: 50%;
+		  transform: translateY(-50%);
+		  width: 40px;
+		  height: 40px;
+		  background: rgba(0,0,0,0.3);
+		  color: #fff;
+		  font-size: 20px;
+		  line-height: 40px;
+		  text-align: center;
+		  border-radius: 50%;
+		  z-index: 10;
+		}
+		.prev{ left: 10px; }
+		.next{ right: 10px; }
+		
+		/* 轮播小圆点 */
+		#button{
+		  position: absolute;
+		  bottom: 15px;
+		  left: 50%;
+		  transform: translateX(-50%);
+		  display: flex;
+		  gap: 8px;
+		  z-index: 10;
+		}
+		#button li{
+		  width: 10px;
+		  height: 10px;
+		  border-radius: 50%;
+		  background: rgba(255,255,255,0.5);
+		  cursor: pointer;
+		}
+		#button li.select{
+		  background: #fff; /* 当前选中的圆点高亮 */
+		}
+		</style>
+	</head>
+	<body>
+		<div class="main">
+		  <ul class="leftnav">
+		    <li>
+		      <span>有品推荐 / AI科技</span>
+		      <div class="store">2222222222</div>
+		    </li>
+		    <li><span>有品推荐 / AI科技</span><div class="store">11111111</div></li>
+		    <li><span>有品推荐 / AI科技</span><div class="store">11111111</div></li>
+		    <li><span>有品推荐 / AI科技</span><div class="store">1111111</div></li>
+		    <li><span>有品推荐 / AI科技</span><div class="store">111111</div></li>
+		    <li><span>有品推荐 / AI科技</span><div class="store">111111</div></li>
+		    <li><span>有品推荐 / AI科技</span><div class="store">111111</div></li>
+		    <li><span>有品推荐 / AI科技</span><div class="store">1111111</div></li>
+		    <li><span>有品推荐 / AI科技</span><div class="store">11111111</div></li>
+		    <li><span>有品推荐 / AI科技</span><div class="store">1111111</div></li>
+		  </ul>
+		
+		  <!-- 轮播图banner必须放在.main内部，和leftnav同级 -->
+		  <div id="banner">
+		    <img src="images/ca727ce4f84dc1db9f55118303d80f07.webp" alt="" width="600px" height="400px">
+		    <!-- 左侧按钮箭头 -->
+		    <a href="#" class="prev"> &lt; </a>
+		    <!-- 右侧按钮箭头 -->
+		    <a href="#" class="next"> &gt; </a>
+		    <!-- 小圆点 -->
+		    <ul id="button">
+		      <li class="select"></li>
+		      <li></li>
+		      <li></li>
+		      <li></li>
+		      <li></li>
+		    </ul>
+		  </div>
+		</div>
+	</body>
+</html>

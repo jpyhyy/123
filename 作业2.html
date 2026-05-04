@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <!-- 移动端适配，保证高清显示 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>北方高温明日达鼎盛 京津冀多地地表温度将超60℃</title>
+    <style>
+        /* 全局样式重置 */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+        }
+
+        /* 页面容器 */
+        .container {
+            width: 100%;
+           
+            background: #fff;
+           
+            box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+        }
+
+        /* 新闻标题 */
+        .news-title {
+            font-size: 24px;
+            font-weight: bold;
+            color: #1f2329;
+            text-align: center;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #e5e9f0;
+        }
+
+        /* 发布信息栏 */
+        .news-meta {
+            font-size: 13px;
+            color: #666;
+            text-align: center;
+            margin-bottom: 20px;
+            padding: 8px 0;
+            background: #f8f9fa;
+            border-radius: 4px;
+        }
+
+        .meta-item {
+            margin: 0 10px;
+        }
+
+        /* 搜索栏 */
+        .search-bar {
+            display: flex;
+            justify-content: flex-end;
+            margin-bottom: 20px;
+        }
+
+        .search-input {
+            padding: 6px 12px;
+            border: 1px solid #ddd;
+            border-radius: 4px 0 0 4px;
+            outline: none;
+            font-size: 14px;
+        }
+
+        .search-btn {
+            padding: 6px 16px;
+            border: none;
+            background: #007bff;
+            color: #fff;
+            border-radius: 0 4px 4px 0;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        .search-btn:hover {
+            background: #0056b3;
+        }
+
+        /* 地图图片容器 */
+        .map-container {
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        .map-img {
+            max-width: 100%;
+            height: auto;
+            border: 1px solid #eee;
+            border-radius: 4px;
+        }
+
+        /* 新闻正文 */
+        .news-content {
+            font-size: 16px;
+            line-height: 1.8;
+            color: #333;
+            margin-top: 20px;
+        }
+
+        .news-content p {
+            margin-bottom: 16px;
+            text-align: justify;
+        }
+
+        .highlight {
+            color: #d9534f;
+            font-weight: 500;
+        }
+
+        /* 底部信息 */
+        .footer-info {
+            margin-top: 30px;
+            padding-top: 15px;
+            border-top: 1px solid #e5e9f0;
+            font-size: 13px;
+            color: #999;
+            text-align: right;
+        }
+
+        /* 响应式适配 */
+        @media (max-width: 768px) {
+            .container {
+                padding: 15px;
+                margin: 10px;
+            }
+            .news-title {
+                font-size: 20px;
+            }
+            .news-content {
+                font-size: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    
+
+        <!-- 新闻标题 -->
+        <h1 class="news-title">北方高温明日达鼎盛 京津冀多地地表温度将超60℃</h1>
+
+        <!-- 发布信息 -->
+        <div class="news-meta">
+           
+            <span class="meta-item">2019-07-03 16:31:47</span>
+            <span class="meta-item" >来源：中国天气网</span>
+			<span class="container"> <input type="text" class="search-input" placeholder="请输入查询条件">
+		        <button class="search-btn">搜索</button> </span>
+        </div>
+		
+
+        <!-- 地图图片 -->
+        <div class="map-container">
+            <img src="images/屏幕截图 2026-03-26 221000.png"
+                 alt="07月03日14时地面自动观测站气温" class="map-img">
+        </div>
+
+        <!-- 新闻正文 -->
+        <div class="news-content">
+            <p>中国天气网 今天（3日），华北、黄淮多地出现高温天气，截至下午2点，北京、天津、郑州等地气温突破35℃。预报显示，今后三天（3-5日），这一带的高温天气将继续发酵，高温范围以及强度将在4日达到鼎盛，预计北京、天津、石家庄、济南等地明天的最高气温有望突破38℃，其中北京和石家庄的最高气温还有望创今年以来的新高。</p>
+            <p class="highlight">气温41.4℃！地温66.5！北京强势迎七月首个高温日</p>
+            <p>今天，华北、黄淮一带的高温持续发酵，截至今天下午2点，陕西西北部、山西西南部、河北南部、北京、天津、山西西部、河南北部最高气温已普遍超过35℃。大城市中，北京、天津、郑州均迎来高温日。</p>
+            <p>在阳光暴晒下，地表温度也逐渐走高。今天下午2点，华北黄淮大部地区的地表温度都在50℃以上，部分地区地表温度甚至超过60℃。其中，河北衡水地表温度高达68.3℃，天津站和北京站附近的地表温度分别高达66.6℃和66.5℃。</p>
+            <p class="highlight">明日热度再升级！京津冀携手冲击38℃+</p>
+            <p>中国天气网气象分析师王伟跃介绍，明天（4日），华北、黄淮地区35℃以上的高温天气还将继续升级，并进入鼎盛阶段，高温强度和范围都将发展到最强。明天，北京南部、天津大部、河北中部和南部、山西西南部、河南北部、山东部分地区的最高气温都将达到或超过35℃。</p>
+            <p>不过，专家提醒，济南被雨水天气完美绕开，因此未来一周，当地的高温还会天天上岗。在此提醒当地居民注意防暑降温，防范持续高温带来的各种不利影响。（文/张格）</p>
+        </div>
+
+
+        
+    </div>
+</body>
+</html>

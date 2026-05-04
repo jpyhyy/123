@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title></title>
+	</head>
+	<body>
+		<button id="btn">点我</button>
+		<button id="dfe">重置</button>
+		<p id="counter">点击次数</p>
+		<script>
+			let btn=document.querySelector('#btn')
+			let p=document.querySelector('#counter')
+			let backBtn=document.querySelector('#dfe')
+			let count=0;
+			btn.onclick=function(){
+				count++;
+				p.innerHTML='点击次数：'+count;}
+				dfe.onclick=function(){
+					count= 0;
+					p.innerHTML='点击次数：'+count;
+			}
+			
+		</script>
+	</body>
+</html>

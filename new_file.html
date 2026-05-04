@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+    <style>
+		body {
+		            font-family: "Microsoft Yahei", sans-serif;
+		            /* 核心：给页面设置最大宽度 + 自动居中，左右就会留白 */
+		            max-width: 900px;  
+		            margin: 20px auto; 
+		            /* 可以调整左右留白大小 */
+		            padding: 0 40px; 
+		        }
+        
+        .header {
+            display: flex;
+            align-items: baseline;
+            border-bottom: 2px solid #00468b;
+            margin-bottom: 20px;
+        }
+        .header h1 {
+            font-size: 50px;
+            margin: 0 20px 0 0;
+            color: #000;
+        }
+        .nav a {
+            font-size: 30px;
+            color: #333;
+            text-decoration: none;
+            margin: 0 15px;
+        }
+        .nav a:hover {
+            color: #00468b;
+            text-decoration: underline;
+        }
+        .image-row {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 25px;
+        }
+        .image-item {
+            flex: 1;
+        }
+        .image-item img {
+            width: 100%;
+            border: 2px solid #d0d7e5;
+            border-radius: 4px;
+        }
+        .news-list {
+            font-size: 22px;
+            line-height: 2.2;
+        }
+        .news-list li {
+            list-style-type: square;
+            margin-left: 20px;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>军事</h1>
+        <div class="nav">
+            <a href="#">国防观察</a>
+            <a href="#">环球军情</a>
+            <a href="#">兵器解析</a>
+            <a href="#">更多</a>
+        </div>
+    </div>
+
+    <div class="image-row">
+        <div class="image-item">
+            <img src="https://picsum.photos/id/1011/600/350" alt="美军驱逐舰发射导弹">
+        </div>
+        <div class="image-item">
+            <img src="https://picsum.photos/id/1025/600/350" alt="中国战斗机">
+        </div>
+    </div>
+
+    <ul class="news-list">
+        <li>中国战斗机发展史上的一次里程碑歼20量产了！</li>
+        <li>西媒：印总理首访以色列将签军购大单(图)</li>
+        <li>辽宁舰是否形成初始战斗力，就看这个了</li>
+        <li>中国战斗机发展史上的一次里程碑：歼20量产了！...</li>
+        <li>中国战斗机发展史上的一次里程碑：歼20量产了！</li>
+        <li>中国战斗机发展史上的一次里程碑：歼20量产了！</li>
+        <li>中国战斗机发展史上的一次里程碑：歼20量产了！</li>
+        <li>中国战斗机发展史上的一次里程碑：歼20量产了！</li>
+    </ul>
+</body>
+</html>

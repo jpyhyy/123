@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <title>缓慢放大效果</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* 容器居中，方便查看 */
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background-color: #f0f0f0;
+        }
+
+        .banner {
+            width: 400px;
+           
+            overflow: hidden;
+            border-radius: 8px; 
+        }
+
+        .banner img {
+            width: 100%;
+            display: block; 
+            transition: transform 0.3s ease;
+            transform: scale(1);
+        }
+        .banner img:hover {
+            transform: scale(1.1);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+    </style>
+</head>
+<body>
+    <div class="banner">
+
+        <img src="images/ca727ce4f84dc1db9f55118303d80f07.webp" alt="">
+    </div>
+</body>
+</html>

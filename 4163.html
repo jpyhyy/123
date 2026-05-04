@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <title></title>
+    <style>
+        .box {
+            width: 400px;
+            height: 200px;
+            background: red;
+            line-height: 100px;
+            text-align: center;
+            margin: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="box">鼠标移入变色</div>
+
+<script>
+    let box = document.querySelector('.box');
+
+    // 鼠标移入
+    box.onmouseenter = function () {
+        this.style.backgroundColor = 'orange';
+    };
+
+    // 鼠标移出
+    box.onmouseleave = function () {
+        this.style.backgroundColor = 'red-';
+    };
+</script>
+
+</body>
+</html>

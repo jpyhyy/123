@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>表格布局综合练习</title>
+    <style>
+        /* 全局样式：所有文字添加下划线 */
+        * {
+            text-decoration: underline;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* 表格基础样式：总宽度800px，合并边框保证样式统一 */
+        table {
+            width: 800px;
+            border-collapse: collapse;
+			
+            margin: 20px auto; /* 页面居中显示 */
+        }
+
+        /* 统一所有单元格边框样式 */
+        td {
+            border: 5px solid #00ffff;
+            text-align: center; /* 全局水平居中 */
+        }
+
+        /* 首部单元格样式 */
+        .header {
+			background-color: red;
+            height: 80px;
+            color: green;
+        }
+
+        /* 左部单元格样式 */
+        .left {
+			background-color: blue;
+            height: 300px;
+            width: 150px;
+            color: blue;
+        }
+
+        /* 右部单元格样式 */
+        .right {
+			background-color: green;
+            width: 650px;
+            color: red;
+        }
+
+        /* 底部单元格样式 */
+        .footer {
+			background-color: aqua;
+            height: 50px;
+            color: purple;
+        }
+    </style>
+</head>
+<body>
+    <table cellspacing="5">
+        <!-- 首部行：跨2列占满整行 -->
+        <tr>
+            <td colspan="2" class="header">首部</td>
+        </tr>
+        <!-- 主体行：左部+右部 -->
+        <tr>
+            <td class="left">左部</td>
+            <td class="right">右部</td>
+        </tr>
+        <!-- 底部行：跨2列占满整行 -->
+        <tr>
+            <td colspan="2" class="footer">底部</td>
+        </tr>
+    </table>
+</body>
+</html>
